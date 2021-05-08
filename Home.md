@@ -28,7 +28,7 @@ to continue unobserved.
 4) **DoS:** is an intrusion which disrupts the computer resources via memory so as to cause excessive business,
 in order to prevent authorised requests from accessing a
 device.
-5) Exploit: is a sequence of instructions that takes advantage of a glitch, bug or vulnerability, causing an
+5) **Exploit:** is a sequence of instructions that takes advantage of a glitch, bug or vulnerability, causing an
 unintentional or unsuspected behavior on a host or a
 network.
 6)** Generic:** is a technique that establishes against every
@@ -37,11 +37,11 @@ without respect to the configuration of the block-cipher.
 7) **Reconnaissance:** also can be defined as a probe, and it
 is an attack which gathers information about a computer
 network to evade its security controls.
-8) Shellcode: is malware in which the attacker penetrates
+8) **Shellcode:** is malware in which the attacker penetrates
 a slight piece of code starting from a shell to control the
 compromised machine.
-9) is an attack in which the attacker replicates
+9)**Worm:** is an attack in which the attacker replicates
 itself to spread on other computers. Often, it utilises
 a computer network to spread itself, depending on the
 security failures of the target computer used to access
-it
+it.
